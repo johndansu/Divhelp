@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portal - Divhelp School</title>
+    <link rel="stylesheet" href="student-portal.css" />
+  </head>
+  <body>
+    <header class="portal-header">
+      <div class="header-content">
+        <div class="brand">Divhelp School</div>
+        <nav class="portal-nav">
+          <a href="#dashboard" class="nav-link active">Dashboard</a>
+          <a href="#grades" class="nav-link">Current Term</a>
+          <a href="#previous-results" class="nav-link">Previous Results</a>
+          <a href="#assignments" class="nav-link">Assignments</a>
+          <a href="#schedule" class="nav-link">Schedule</a>
+          <a href="#downloads" class="nav-link">Downloads</a>
+        </nav>
+        <a href="index.html" class="back-home">← Back to Home</a>
+      </div>
+    </header>
+
+    <div class="welcome-section">
+      <div class="welcome-content">
+        <div class="student-profile">
+          <div class="profile-picture">
+            <img
+              src="https://via.placeholder.com/80x80/1f2937/ffffff?text=JD"
+              alt="Student Profile"
+            />
+          </div>
+          <div class="student-info">
+            <h2>Welcome back, John Doe!</h2>
+            <p>SSS 2A • Student ID: 2024001</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main class="portal-main">
+      <section id="dashboard" class="dashboard-section">
+        <h1>Student Dashboard</h1>
+
+        <div class="dashboard-grid">
+          <div class="dashboard-card">
+            <h3>Current Position</h3>
+            <div class="position-display">5th</div>
+            <p>Out of 45 students</p>
+          </div>
+
+          <div class="dashboard-card">
+            <h3>Attendance</h3>
+            <div class="attendance-display">95%</div>
+            <p>This term</p>
+          </div>
+
+          <div class="dashboard-card">
+            <h3>Next Class</h3>
+            <div class="next-class">Mathematics</div>
+            <p>Room 201 - 10:30 AM</p>
+          </div>
+
+          <div class="dashboard-card">
+            <h3>Pending Tasks</h3>
+            <div class="tasks-count">3</div>
+            <p>Due this week</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="grades" class="grades-section">
+        <h2>Current Term Results (Second Term)</h2>
+        <div class="grades-table">
+          <div class="grade-row header">
+            <span>Subject</span>
+            <span>Test 1</span>
+            <span>Test 2</span>
+            <span>Assignment</span>
+            <span>Exam</span>
+            <span>Total</span>
+            <span>Grade</span>
+          </div>
+          <div class="grade-row">
+            <span>Mathematics</span>
+            <span>18/20</span>
+            <span>19/20</span>
+            <span>15/15</span>
+            <span>38/40</span>
+            <span class="total">90/95</span>
+            <span class="grade">A1</span>
+          </div>
+          <div class="grade-row">
+            <span>English</span>
+            <span>17/20</span>
+            <span>18/20</span>
+            <span>14/15</span>
+            <span>35/40</span>
+            <span class="total">84/95</span>
+            <span class="grade">B2</span>
+          </div>
+          <div class="grade-row">
+            <span>Physics</span>
+            <span>16/20</span>
+            <span>17/20</span>
+            <span>13/15</span>
+            <span>32/40</span>
+            <span class="total">78/95</span>
+            <span class="grade">B3</span>
+          </div>
+          <div class="grade-row">
+            <span>Chemistry</span>
+            <span>19/20</span>
+            <span>18/20</span>
+            <span>15/15</span>
+            <span>36/40</span>
+            <span class="total">88/95</span>
+            <span class="grade">A2</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="previous-results" class="previous-results-section">
+        <h2>Previous Term Results</h2>
+        <div class="terms-tabs">
+          <button class="term-tab active" onclick="showTermResults('first')">
+            First Term
+          </button>
+          <button class="term-tab" onclick="showTermResults('second')">
+            Second Term
+          </button>
+          <button class="term-tab" onclick="showTermResults('third')">
+            Third Term
+          </button>
+        </div>
+
+        <div id="first-term" class="term-results active">
+          <h3>First Term Summary</h3>
+          <div class="term-summary">
+            <div class="summary-card">
+              <h4>Position</h4>
+              <div class="summary-value">3rd</div>
+              <p>Out of 45 students</p>
+            </div>
+            <div class="summary-card">
+              <h4>Average</h4>
+              <div class="summary-value">87.5%</div>
+              <p>Overall performance</p>
+            </div>
+            <div class="summary-card">
+              <h4>Best Subject</h4>
+              <div class="summary-value">Mathematics</div>
+              <p>92% (A1)</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="second-term" class="term-results">
+          <h3>Second Term Summary</h3>
+          <div class="term-summary">
+            <div class="summary-card">
+              <h4>Position</h4>
+              <div class="summary-value">5th</div>
+              <p>Out of 45 students</p>
+            </div>
+            <div class="summary-card">
+              <h4>Average</h4>
+              <div class="summary-value">85.0%</div>
+              <p>Overall performance</p>
+            </div>
+            <div class="summary-card">
+              <h4>Best Subject</h4>
+              <div class="summary-value">Chemistry</div>
+              <p>88% (A2)</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="third-term" class="term-results">
+          <h3>Third Term Summary</h3>
+          <div class="term-summary">
+            <div class="summary-card">
+              <h4>Position</h4>
+              <div class="summary-value">--</div>
+              <p>Not yet available</p>
+            </div>
+            <div class="summary-card">
+              <h4>Average</h4>
+              <div class="summary-value">--</div>
+              <p>Not yet available</p>
+            </div>
+            <div class="summary-card">
+              <h4>Best Subject</h4>
+              <div class="summary-value">--</div>
+              <p>Not yet available</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="assignments" class="assignments-section">
+        <h2>Recent Assignments</h2>
+        <div class="assignments-list">
+          <div class="assignment-item">
+            <div class="assignment-header">
+              <h3>Physics Lab Report</h3>
+              <span class="due-date">Due: Dec 20, 2024</span>
+            </div>
+            <p>Complete lab report on electrical circuits experiment</p>
+            <span class="status pending">Pending</span>
+          </div>
+
+          <div class="assignment-item">
+            <div class="assignment-header">
+              <h3>Mathematics Problem Set</h3>
+              <span class="due-date">Due: Dec 18, 2024</span>
+            </div>
+            <p>Complete problems 1-15 in Chapter 8</p>
+            <span class="status completed">Completed</span>
+          </div>
+
+          <div class="assignment-item">
+            <div class="assignment-header">
+              <h3>English Essay</h3>
+              <span class="due-date">Due: Dec 22, 2024</span>
+            </div>
+            <p>Write a 1000-word essay on Shakespeare's themes</p>
+            <span class="status pending">Pending</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="schedule" class="schedule-section">
+        <h2>Today's Schedule</h2>
+        <div class="schedule-timeline">
+          <div class="schedule-item">
+            <div class="time">8:00 AM</div>
+            <div class="class-info">
+              <h3>Assembly</h3>
+              <p>School Hall</p>
+            </div>
+          </div>
+
+          <div class="schedule-item">
+            <div class="time">8:30 AM</div>
+            <div class="class-info">
+              <h3>Mathematics</h3>
+              <p>Room 201 - Mr. Tunde</p>
+            </div>
+          </div>
+
+          <div class="schedule-item">
+            <div class="time">9:30 AM</div>
+            <div class="class-info">
+              <h3>English</h3>
+              <p>Room 105 - Mrs. Halima</p>
+            </div>
+          </div>
+
+          <div class="schedule-item">
+            <div class="time">10:30 AM</div>
+            <div class="class-info">
+              <h3>Break</h3>
+              <p>Cafeteria</p>
+            </div>
+          </div>
+
+          <div class="schedule-item">
+            <div class="time">11:00 AM</div>
+            <div class="class-info">
+              <h3>Physics</h3>
+              <p>Lab 3 - Mrs. Adaeze</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="downloads" class="downloads-section">
+        <h2>Downloads & Documents</h2>
+        <div class="downloads-grid">
+          <div class="download-item">
+            <div class="download-icon">📄</div>
+            <div class="download-info">
+              <h3>Second Term Report Card</h3>
+              <p>PDF format - 245 KB</p>
+              <button
+                class="download-btn"
+                onclick="downloadFile('report-card.pdf')"
+              >
+                Download
+              </button>
+            </div>
+          </div>
+
+          <div class="download-item">
+            <div class="download-icon">📊</div>
+            <div class="download-info">
+              <h3>First Term Results</h3>
+              <p>PDF format - 198 KB</p>
+              <button
+                class="download-btn"
+                onclick="downloadFile('first-term.pdf')"
+              >
+                Download
+              </button>
+            </div>
+          </div>
+
+          <div class="download-item">
+            <div class="download-icon">📋</div>
+            <div class="download-info">
+              <h3>Class Timetable</h3>
+              <p>PDF format - 156 KB</p>
+              <button
+                class="download-btn"
+                onclick="downloadFile('timetable.pdf')"
+              >
+                Download
+              </button>
+            </div>
+          </div>
+
+          <div class="download-item">
+            <div class="download-icon">📚</div>
+            <div class="download-info">
+              <h3>Subject Syllabi</h3>
+              <p>ZIP format - 2.1 MB</p>
+              <button
+                class="download-btn"
+                onclick="downloadFile('syllabi.zip')"
+              >
+                Download
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="student-portal.js"></script>
+  </body>
+</html>

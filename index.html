@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Divhelp School - Excellence in Education</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">Divhelp School</div>
+        <ul class="nav-links" id="navLinks">
+          <li><a onclick="scrollToSection('home')">Home</a></li>
+          <li><a onclick="scrollToSection('about')">About</a></li>
+          <li><a onclick="scrollToSection('programs')">Programs</a></li>
+          <li><a onclick="scrollToSection('faculty')">Faculty</a></li>
+          <li><a onclick="scrollToSection('gallery')">Gallery</a></li>
+          <li><a onclick="scrollToSection('activities')">Activities</a></li>
+          <li><a onclick="scrollToSection('awards')">Recognition</a></li>
+          <li><a onclick="scrollToSection('admissions')">Admissions</a></li>
+          <li><a onclick="scrollToSection('faq')">FAQ</a></li>
+          <li><a onclick="scrollToSection('contact')">Contact</a></li>
+        </ul>
+        <div class="auth-buttons">
+          <button class="auth-btn signin-btn" onclick="openModal('signin')">
+            Sign In
+          </button>
+          <button class="auth-btn signup-btn" onclick="openModal('signup')">
+            Apply Now
+          </button>
+        </div>
+        <div class="mobile-menu" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Divhelp School</h1>
+          <p class="tagline">
+            Preparing tomorrow's leaders through academic excellence, character
+            development, and innovative learning
+          </p>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number">25+</span>
+              <span class="stat-label">Years of Excellence</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">98%</span>
+              <span class="stat-label">University Acceptance</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">15:1</span>
+              <span class="stat-label">Student-Teacher Ratio</span>
+            </div>
+          </div>
+
+          <a
+            href="#contact"
+            class="cta-button"
+            onclick="scrollToSection('contact')"
+            >Schedule Campus Tour</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section id="faculty" class="programs">
+      <div class="container">
+        <h2 class="section-title">Our Faculty</h2>
+        <p class="section-subtitle">
+          Experienced educators committed to student success
+        </p>
+        <div class="programs-grid">
+          <div class="program-card">
+            <h3>Mrs. Adaeze N.</h3>
+            <p>
+              Head of Sciences with 15+ years teaching Chemistry and leading
+              STEM initiatives.
+            </p>
+          </div>
+          <div class="program-card">
+            <h3>Mr. Tunde A.</h3>
+            <p>
+              Mathematics lead, competition coach, and WAEC examiner with a
+              passion for problem-solving.
+            </p>
+          </div>
+          <div class="program-card">
+            <h3>Mrs. Halima S.</h3>
+            <p>
+              Language arts specialist focusing on literacy, creative writing,
+              and debate mentoring.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About Divhelp School</h2>
+        <p class="section-subtitle">
+          Founded on principles of academic rigor, character development, and
+          global citizenship
+        </p>
+
+        <div class="about-content">
+          <div class="about-text">
+            <h3>Educational Philosophy</h3>
+            <p>
+              At Divhelp School, we believe in developing well-rounded
+              individuals who are prepared to meet the challenges of the 21st
+              century. Our comprehensive curriculum combines academic excellence
+              with character education, preparing students for success in higher
+              education and beyond.
+            </p>
+
+            <h3>Our Commitment</h3>
+            <ul class="about-features">
+              <li>Rigorous academic standards with personalized attention</li>
+              <li>Experienced faculty with advanced degrees</li>
+              <li>State-of-the-art facilities and learning resources</li>
+              <li>Comprehensive college preparation programs</li>
+              <li>Strong emphasis on critical thinking and problem-solving</li>
+              <li>Character education and leadership development</li>
+            </ul>
+          </div>
+          <div class="about-image">
+            <div class="about-placeholder">
+              <h3>Campus Environment</h3>
+              <p>
+                Modern facilities designed for<br />optimal learning experiences
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="programs">
+      <div class="container">
+        <h2 class="section-title">Academic Programs</h2>
+        <p class="section-subtitle">
+          Comprehensive curriculum designed to prepare students for academic and
+          professional success
+        </p>
+
+        <div class="programs-grid">
+          <div class="program-card">
+            <h3>STEM Excellence</h3>
+            <p>
+              Advanced mathematics, sciences, technology, and engineering
+              programs with hands-on laboratory experiences and research
+              opportunities.
+            </p>
+          </div>
+          <div class="program-card">
+            <h3>Liberal Arts</h3>
+            <p>
+              Comprehensive humanities program including literature, history,
+              philosophy, and critical writing to develop analytical thinking
+              skills.
+            </p>
+          </div>
+          <div class="program-card">
+            <h3>World Languages</h3>
+            <p>
+              Immersive language learning programs in Spanish, French, Mandarin,
+              and Latin to prepare global citizens.
+            </p>
+          </div>
+          <div class="program-card">
+            <h3>Fine Arts</h3>
+            <p>
+              Professional-level instruction in visual arts, music, theater, and
+              digital media with opportunities for exhibition and performance.
+            </p>
+          </div>
+          <div class="program-card">
+            <h3>Advanced Placement</h3>
+            <p>
+              Comprehensive AP program offering over 20 courses to prepare
+              students for college-level academic work.
+            </p>
+          </div>
+          <div class="program-card">
+            <h3>Leadership & Service</h3>
+            <p>
+              Character development through student government, community
+              service, and leadership training programs.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <h2 class="section-title">School Gallery</h2>
+        <p class="section-subtitle">
+          Explore our vibrant campus life and modern facilities
+        </p>
+
+        <div class="gallery-tabs">
+          <button
+            class="gallery-tab active"
+            onclick="showGalleryCategory('facilities', this)"
+          >
+            Facilities
+          </button>
+          <button
+            class="gallery-tab"
+            onclick="showGalleryCategory('academics', this)"
+          >
+            Academics
+          </button>
+          <button
+            class="gallery-tab"
+            onclick="showGalleryCategory('sports', this)"
+          >
+            Sports
+          </button>
+          <button
+            class="gallery-tab"
+            onclick="showGalleryCategory('events', this)"
+          >
+            Events
+          </button>
+          <button
+            class="gallery-tab"
+            onclick="showGalleryCategory('campus', this)"
+          >
+            Campus Life
+          </button>
+        </div>
+
+        <div id="facilities" class="gallery-category active">
+          <div class="gallery-item">
+            <div class="gallery-image">Modern Library Complex</div>
+            <div class="gallery-content">
+              <h3>Digital Learning Center</h3>
+              <p>
+                State-of-the-art library with over 50,000 books, digital
+                resources, and quiet study areas for focused learning.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">Science Laboratory</div>
+            <div class="gallery-content">
+              <h3>Advanced Science Labs</h3>
+              <p>
+                Fully equipped laboratories for Physics, Chemistry, and Biology
+                with modern equipment and safety systems.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">Computer Center</div>
+            <div class="gallery-content">
+              <h3>ICT Learning Hub</h3>
+              <p>
+                Modern computer lab with high-speed internet, latest software,
+                and interactive learning platforms.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">School Cafeteria</div>
+            <div class="gallery-content">
+              <h3>Dining Facility</h3>
+              <p>
+                Spacious cafeteria serving nutritious meals with options for
+                different dietary requirements.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">Medical Center</div>
+            <div class="gallery-content">
+              <h3>Health Center</h3>
+              <p>
+                On-campus medical facility with qualified nurses and basic
+                medical equipment for student healthcare.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">School Bus Fleet</div>
+            <div class="gallery-content">
+              <h3>Transportation Service</h3>
+              <p>
+                Safe and reliable school bus service covering major areas of
+                Lagos with GPS tracking for security.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="academics" class="gallery-category">
+          <div class="gallery-item">
+            <div class="gallery-image">WAEC Preparation Class</div>
+            <div class="gallery-content">
+              <h3>WAEC/JAMB Preparation</h3>
+              <p>
+                Intensive preparation classes for WAEC, NECO, and JAMB
+                examinations with experienced tutors.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">Mathematics Class</div>
+            <div class="gallery-content">
+              <h3>Interactive Learning</h3>
+              <p>
+                Modern teaching methods with interactive whiteboards and digital
+                learning tools in every classroom.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">Language Laboratory</div>
+            <div class="gallery-content">
+              <h3>Language Studies</h3>
+              <p>
+                Dedicated language lab for English proficiency and foreign
+                language learning programs.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">Art & Design Studio</div>
+            <div class="gallery-content">
+              <h3>Creative Arts</h3>
+              <p>
+                Well-equipped art studio for visual arts, crafts, and design
+                courses with professional materials.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="sports" class="gallery-category">
+          <div class="gallery-item">
+            <div class="gallery-image">Football Field</div>
+            <div class="gallery-content">
+              <h3>Sports Complex</h3>
+              <p>
+                Full-size football field with proper drainage and lighting for
+                training and inter-school competitions.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">Basketball Court</div>
+            <div class="gallery-content">
+              <h3>Multi-Purpose Courts</h3>
+              <p>
+                Indoor basketball and volleyball courts with modern flooring and
+                equipment storage facilities.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">Swimming Pool</div>
+            <div class="gallery-content">
+              <h3>Aquatic Center</h3>
+              <p>
+                Olympic-size swimming pool with certified lifeguards and
+                swimming instruction programs.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">Athletic Track</div>
+            <div class="gallery-content">
+              <h3>Track & Field</h3>
+              <p>
+                400-meter athletic track with field event areas for javelin,
+                shot put, and long jump activities.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="events" class="gallery-category">
+          <div class="gallery-item">
+            <div class="gallery-image">Graduation Ceremony</div>
+            <div class="gallery-content">
+              <h3>Annual Graduation</h3>
+              <p>
+                Celebrating academic achievements with formal graduation
+                ceremonies for each graduating class.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">Cultural Day Celebration</div>
+            <div class="gallery-content">
+              <h3>Cultural Events</h3>
+              <p>
+                Celebrating Nigerian heritage through cultural days, traditional
+                dance, and local language programs.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">Science Fair</div>
+            <div class="gallery-content">
+              <h3>Academic Competitions</h3>
+              <p>
+                Annual science fair, mathematics olympiad, and debate
+                competitions to showcase student talents.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">Inter-House Sports</div>
+            <div class="gallery-content">
+              <h3>Sports Competitions</h3>
+              <p>
+                Annual inter-house sports competitions fostering healthy
+                competition and school spirit.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="campus" class="gallery-category">
+          <div class="gallery-item">
+            <div class="gallery-image">School Assembly</div>
+            <div class="gallery-content">
+              <h3>Morning Assembly</h3>
+              <p>
+                Daily morning assemblies promoting unity, school values, and
+                important announcements.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">Student Council Meeting</div>
+            <div class="gallery-content">
+              <h3>Student Leadership</h3>
+              <p>
+                Active student government fostering leadership skills and
+                student voice in school decisions.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">Club Activities</div>
+            <div class="gallery-content">
+              <h3>Extracurricular Activities</h3>
+              <p>
+                Various clubs including debate, drama, chess, robotics, and
+                environmental conservation groups.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-image">School Garden</div>
+            <div class="gallery-content">
+              <h3>Environmental Programs</h3>
+              <p>
+                School garden and environmental conservation projects teaching
+                sustainability and responsibility.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="activities" class="programs">
+      <div class="container">
+        <h2 class="section-title">Clubs & Activities</h2>
+        <p class="section-subtitle">
+          Holistic development through leadership, creativity, service, and
+          sports
+        </p>
+
+        <div class="programs-grid">
+          <div class="program-card">
+            <h3>Debate & Public Speaking</h3>
+            <p>
+              Build confidence and persuasive communication skills through
+              debates, MUN, and public speaking competitions.
+            </p>
+          </div>
+          <div class="program-card">
+            <h3>Robotics & Coding</h3>
+            <p>
+              Hands-on STEM club exploring programming, robotics kits, and local
+              hackathons to solve real-world problems.
+            </p>
+          </div>
+          <div class="program-card">
+            <h3>Music & Choir</h3>
+            <p>
+              Vocal and instrumental training with opportunities to perform at
+              school concerts and community events.
+            </p>
+          </div>
+          <div class="program-card">
+            <h3>Drama & Theatre</h3>
+            <p>
+              Stage productions that encourage creativity, teamwork, and
+              self-expression through acting and set design.
+            </p>
+          </div>
+          <div class="program-card">
+            <h3>Sports Teams</h3>
+            <p>
+              Football, basketball, athletics, and swimming with professional
+              coaching and inter-school competitions.
+            </p>
+          </div>
+          <div class="program-card">
+            <h3>Community Service</h3>
+            <p>
+              Service learning projects that nurture empathy, leadership, and a
+              sense of responsibility to society.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="container">
+        <h2 class="section-title">What Parents Say</h2>
+        <p class="section-subtitle">
+          Trusted by families across Lagos for quality education and character
+          development
+        </p>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <p class="testimonial-quote">
+              "Divhelp School has exceeded our expectations. My daughter's
+              confidence and academic performance have improved tremendously.
+              The teachers are dedicated and the facilities are excellent."
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">MO</div>
+              <div class="testimonial-info">
+                <h4>Mrs. Modupe Okonkwo</h4>
+                <p>Parent - SS2 Student</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <p class="testimonial-quote">
+              "The holistic approach to education at Divhelp is remarkable. My
+              son not only excels academically but has also developed strong
+              leadership skills through the various programs offered."
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">EA</div>
+              <div class="testimonial-info">
+                <h4>Engr. Emmanuel Adebayo</h4>
+                <p>Parent - JSS3 Student</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <p class="testimonial-quote">
+              "The school's commitment to both academic excellence and moral
+              values aligns perfectly with our family's expectations. We're
+              proud to be part of the Divhelp community."
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">FI</div>
+              <div class="testimonial-info">
+                <h4>Dr. Funmi Ibrahim</h4>
+                <p>Parent - Primary 5 Student</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="news-events">
+      <div class="container">
+        <h2 class="section-title">Latest News & Events</h2>
+        <p class="section-subtitle">
+          Stay updated with school activities, achievements, and upcoming events
+        </p>
+
+        <div class="news-grid">
+          <div
+            class="news-card"
+            onclick="window.open('post-page.html', '_blank')"
+          >
+            <div class="news-image">WAEC Results Announcement</div>
+            <div class="news-content">
+              <div class="news-date">December 15, 2024</div>
+              <h3 class="news-title">Outstanding WAEC Results 2024</h3>
+              <p class="news-excerpt">
+                Divhelp School achieves 98.5% pass rate in WAEC examinations
+                with 85% of students scoring 5 credits and above including
+                English and Mathematics.
+              </p>
+            </div>
+          </div>
+
+          <div class="news-card">
+            <div class="news-image">Inter-School Competition</div>
+            <div class="news-content">
+              <div class="news-date">November 28, 2024</div>
+              <h3 class="news-title">Mathematics Olympiad Victory</h3>
+              <p class="news-excerpt">
+                Our students emerged champions at the Lagos State Mathematics
+                Olympiad, winning gold and silver medals in various categories.
+              </p>
+            </div>
+          </div>
+
+          <div class="news-card">
+            <div class="news-image">New Academic Session</div>
+            <div class="news-content">
+              <div class="news-date">September 15, 2024</div>
+              <h3 class="news-title">2024/2025 Academic Session Begins</h3>
+              <p class="news-excerpt">
+                Welcome back! New academic session kicks off with enhanced
+                curriculum, new faculty members, and upgraded facilities for
+                better learning experience.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="awards" class="awards">
+      <div class="container">
+        <h2 class="section-title">Awards & Recognition</h2>
+        <p class="section-subtitle">
+          Acknowledged excellence in education and institutional leadership
+        </p>
+
+        <div class="awards-grid">
+          <div class="award-card">
+            <div class="award-icon">🏆</div>
+            <h3>Best Private School Lagos</h3>
+            <p>
+              Recognized as the leading private educational institution in Lagos
+              State for academic excellence and student development programs.
+            </p>
+            <span class="award-year">2024</span>
+          </div>
+          <div class="award-card">
+            <div class="award-icon">⭐</div>
+            <h3>STEM Education Award</h3>
+            <p>
+              Outstanding achievement in science, technology, engineering, and
+              mathematics education programs and student performance.
+            </p>
+            <span class="award-year">2023</span>
+          </div>
+          <div class="award-card">
+            <div class="award-icon">📚</div>
+            <h3>Academic Excellence Recognition</h3>
+            <p>
+              Honored for consistently high WAEC pass rates and exceptional
+              university acceptance rates among graduating students.
+            </p>
+            <span class="award-year">2024</span>
+          </div>
+          <div class="award-card">
+            <div class="award-icon">🌟</div>
+            <h3>Innovation in Education</h3>
+            <p>
+              Recognition for implementing cutting-edge teaching methodologies
+              and digital learning platforms in classroom instruction.
+            </p>
+            <span class="award-year">2023</span>
+          </div>
+          <div class="award-card">
+            <div class="award-icon">🎓</div>
+            <h3>College Preparation Excellence</h3>
+            <p>
+              Distinguished for exceptional university counseling services and
+              outstanding student placement success rates.
+            </p>
+            <span class="award-year">2024</span>
+          </div>
+          <div class="award-card">
+            <div class="award-icon">🏅</div>
+            <h3>Character Education Award</h3>
+            <p>
+              Recognized for outstanding programs in ethics, leadership
+              development, and community service initiatives.
+            </p>
+            <span class="award-year">2022</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions" class="admissions">
+      <div class="container">
+        <h2 class="section-title">Admissions Process</h2>
+        <p class="section-subtitle">
+          Join our community of learners through our straightforward application
+          process
+        </p>
+
+        <div class="admission-steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <h3>Submit Application</h3>
+            <p>
+              Complete our online application form with student information,
+              academic records, and required documents. Application fee is
+              ₦25,000.
+            </p>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <h3>Entrance Assessment</h3>
+            <p>
+              Student takes our entrance examination to assess academic
+              readiness and proper grade placement. Schedule available on
+              weekdays.
+            </p>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <h3>Interview & Tour</h3>
+            <p>
+              Family interview with admissions team and comprehensive campus
+              tour to discuss educational goals and school culture fit.
+            </p>
+          </div>
+          <div class="step">
+            <div class="step-number">4</div>
+            <h3>Admission Decision</h3>
+            <p>
+              Receive admission decision within 48 hours. Upon acceptance,
+              complete enrollment with fee payment and document submission.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="programs">
+      <div class="container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Quick answers to common inquiries</p>
+        <div class="programs-grid">
+          <div class="program-card">
+            <h3>When do admissions open?</h3>
+            <p>
+              Admissions are open year-round, with entrance assessments
+              scheduled weekly during term time.
+            </p>
+          </div>
+          <div class="program-card">
+            <h3>Do you offer scholarships?</h3>
+            <p>
+              Yes. Merit-based and need-based scholarships are available.
+              Contact admissions for criteria and timelines.
+            </p>
+          </div>
+          <div class="program-card">
+            <h3>Is transportation available?</h3>
+            <p>
+              We operate secure bus routes across major areas in Lagos with GPS
+              tracking and trained attendants.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Contact Information</h2>
+        <p class="section-subtitle">
+          Ready to begin your child's educational journey with us?
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Visit Our Campus</h3>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div class="contact-details">
+                <h4>Phone Numbers</h4>
+                <p>
+                  Main Office: +234 (0)1 7745821<br />Admissions: +234 (0)1
+                  7745822<br />WhatsApp: +234 803 123 4567
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div class="contact-details">
+                <h4>Email Addresses</h4>
+                <p>
+                  info@divhelpschool.edu.ng<br />admissions@divhelpschool.edu.ng
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🕐</div>
+              <div class="contact-details">
+                <h4>Office Hours</h4>
+                <p>
+                  Monday - Friday: 8:00 AM - 4:00 PM<br />Saturday: 9:00 AM -
+                  1:00 PM<br />Sunday: Closed
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div class="contact-details">
+                <h4>Campus Address</h4>
+                <p>
+                  Divhelp School<br />
+                  123 Unity Avenue, Ikeja GRA<br />
+                  Lagos, Nigeria
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form">
+            <h3>Send Us a Message</h3>
+            <input type="text" placeholder="Full Name" required />
+            <input type="email" placeholder="Email Address" required />
+            <input type="tel" placeholder="Phone Number" />
+            <input type="text" placeholder="Subject" required />
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="button" class="submit-btn" onclick="submitForm()">
+              Send Message
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <p>
+              &copy; 2025 Divhelp School. All rights reserved. | Committed to
+              Educational Excellence
+            </p>
+          </div>
+          <div class="contact-form">
+            <h3>Newsletter</h3>
+            <input type="email" placeholder="Your email address" />
+            <button
+              class="submit-btn"
+              type="button"
+              onclick="alert('Subscribed!')"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button
+      id="backToTop"
+      class="back-to-top"
+      onclick="scrollToSection('home')"
+    >
+      ↑
+    </button>
+
+    <!-- Sign In Modal -->
+    <div id="signinModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <span class="close" onclick="closeModal('signin')">&times;</span>
+          <h2>Student/Parent Portal</h2>
+          <p>Access your academic information and resources</p>
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <label for="signinEmail">Email Address</label>
+            <input
+              type="email"
+              id="signinEmail"
+              placeholder="Enter your email address"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="signinPassword">Password</label>
+            <input
+              type="password"
+              id="signinPassword"
+              placeholder="Enter your password"
+              required
+            />
+          </div>
+          <button class="modal-submit" onclick="handleSignIn()">Sign In</button>
+          <div class="switch-form">
+            <p>
+              New to Divhelp School?
+              <a href="#" onclick="switchModal('signin', 'signup')"
+                >Apply for Admission</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div id="signupModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <span class="close" onclick="closeModal('signup')">&times;</span>
+          <h2>Application Form</h2>
+          <p>Begin your admission process with us</p>
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <label for="applicantType">Application Type</label>
+            <select id="applicantType" required>
+              <option value="">Select application type</option>
+              <option value="student">Student Application</option>
+              <option value="parent">Parent Inquiry</option>
+              <option value="transfer">Transfer Student</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="signupName">Full Name</label>
+            <input
+              type="text"
+              id="signupName"
+              placeholder="Enter full name"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="signupEmail">Email Address</label>
+            <input
+              type="email"
+              id="signupEmail"
+              placeholder="Enter email address"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="signupPhone">Phone Number</label>
+            <input
+              type="tel"
+              id="signupPhone"
+              placeholder="Enter phone number"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="gradeLevel">Grade Level of Interest</label>
+            <select id="gradeLevel" required>
+              <option value="">Select grade level</option>
+              <option value="nursery">Nursery (Ages 3-5)</option>
+              <option value="primary">Primary 1-6 (Ages 6-11)</option>
+              <option value="jss">Junior Secondary (JSS 1-3)</option>
+              <option value="sss">Senior Secondary (SSS 1-3)</option>
+            </select>
+          </div>
+          <button class="modal-submit" onclick="handleSignUp()">
+            Submit Application
+          </button>
+          <div class="switch-form">
+            <p>
+              Already have an account?
+              <a href="#" onclick="switchModal('signup', 'signin')">Sign In</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery Post Modal -->
+    <div id="postModal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <span class="close" onclick="closeModal('post')">&times;</span>
+          <h2 id="postTitle">Gallery Post</h2>
+          <p id="postSubtitle"></p>
+        </div>
+        <div class="modal-body">
+          <div id="postImage" class="post-image"></div>
+          <div class="post-text">
+            <p id="postBody"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

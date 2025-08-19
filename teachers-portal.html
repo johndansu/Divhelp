@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teachers Portal - Divhelp School</title>
+    <link rel="stylesheet" href="teachers-portal.css" />
+  </head>
+  <body>
+    <header class="portal-header">
+      <div class="header-content">
+        <div class="brand">Divhelp School</div>
+        <nav class="portal-nav">
+          <a href="#dashboard" class="nav-link active">Dashboard</a>
+          <a href="#classes" class="nav-link">My Classes</a>
+          <a href="#grading" class="nav-link">Marking</a>
+          <a href="#attendance" class="nav-link">Attendance</a>
+          <a href="#assignments" class="nav-link">Assignments</a>
+          <a href="#reports" class="nav-link">Reports</a>
+        </nav>
+        <a href="index.html" class="back-home">← Back to Home</a>
+      </div>
+    </header>
+
+    <div class="welcome-section">
+      <div class="welcome-content">
+        <div class="teacher-profile">
+          <div class="profile-picture">
+            <img
+              src="https://via.placeholder.com/80x80/1f2937/ffffff?text=MT"
+              alt="Teacher Profile"
+            />
+          </div>
+          <div class="teacher-info">
+            <h2>Welcome back, Madam Tunde!</h2>
+            <p>Mathematics Teacher • Head of Department • 8 Years Experience</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main class="portal-main">
+      <section id="dashboard" class="dashboard-section">
+        <h1>Teacher Dashboard</h1>
+
+        <div class="dashboard-grid">
+          <div class="dashboard-card">
+            <h3>Total Students</h3>
+            <div class="students-count">156</div>
+            <p>Across 6 classes</p>
+          </div>
+
+          <div class="dashboard-card">
+            <h3>Periods Today</h3>
+            <div class="classes-today">4</div>
+            <p>Next: SS2A at 10:30 AM</p>
+          </div>
+
+          <div class="dashboard-card">
+            <h3>Pending Marks</h3>
+            <div class="pending-grades">23</div>
+            <p>Due this week</p>
+          </div>
+
+          <div class="dashboard-card">
+            <h3>Attendance Rate</h3>
+            <div class="attendance-rate">94%</div>
+            <p>This month average</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="classes" class="classes-section">
+        <h2>My Classes</h2>
+        <div class="classes-grid">
+          <div class="class-card">
+            <div class="class-header">
+              <h3>SS1A</h3>
+              <span class="class-time">8:30 AM - 9:30 AM</span>
+            </div>
+            <div class="class-stats">
+              <div class="stat">
+                <span class="stat-label">Students</span>
+                <span class="stat-value">28</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Room</span>
+                <span class="stat-value">201</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Subject</span>
+                <span class="stat-value">Mathematics</span>
+              </div>
+            </div>
+            <div class="class-actions">
+              <button class="btn-primary" onclick="openClassDetails('ss1a')">
+                View Class
+              </button>
+              <button class="btn-secondary" onclick="takeAttendance('ss1a')">
+                Take Attendance
+              </button>
+            </div>
+          </div>
+
+          <div class="class-card">
+            <div class="class-header">
+              <h3>SS2A</h3>
+              <span class="class-time">10:30 AM - 11:30 AM</span>
+            </div>
+            <div class="class-stats">
+              <div class="stat">
+                <span class="stat-label">Students</span>
+                <span class="stat-value">32</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Room</span>
+                <span class="stat-value">205</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Subject</span>
+                <span class="stat-value">Mathematics</span>
+              </div>
+            </div>
+            <div class="class-actions">
+              <button class="btn-primary" onclick="openClassDetails('ss2a')">
+                View Class
+              </button>
+              <button class="btn-secondary" onclick="takeAttendance('ss2a')">
+                Take Attendance
+              </button>
+            </div>
+          </div>
+
+          <div class="class-card">
+            <div class="class-header">
+              <h3>SS3A</h3>
+              <span class="class-time">2:00 PM - 3:00 PM</span>
+            </div>
+            <div class="class-stats">
+              <div class="stat">
+                <span class="stat-label">Students</span>
+                <span class="stat-value">25</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Room</span>
+                <span class="stat-value">203</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Subject</span>
+                <span class="stat-value">Mathematics</span>
+              </div>
+            </div>
+            <div class="class-actions">
+              <button class="btn-primary" onclick="openClassDetails('ss3a')">
+                View Class
+              </button>
+              <button class="btn-secondary" onclick="takeAttendance('ss3a')">
+                Take Attendance
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="grading" class="grading-section">
+        <h2>Marking & Assessment</h2>
+        <div class="grading-tabs">
+          <button
+            class="grading-tab active"
+            onclick="showGradingTab('current')"
+          >
+            Current Term
+          </button>
+          <button class="grading-tab" onclick="showGradingTab('previous')">
+            Previous Terms
+          </button>
+          <button class="grading-tab" onclick="showGradingTab('reports')">
+            Mark Reports
+          </button>
+        </div>
+
+        <div id="current-grading" class="grading-content active">
+          <div class="grading-header">
+            <h3>Second Term Marking</h3>
+            <button class="btn-primary" onclick="addNewGrade()">
+              Add New Student
+            </button>
+          </div>
+
+          <div class="grading-table">
+            <div class="grade-row header">
+              <span>Student Name</span>
+              <span>Class</span>
+              <span>Test 1</span>
+              <span>Test 2</span>
+              <span>Assignment</span>
+              <span>Exam</span>
+              <span>Total</span>
+              <span>Grade</span>
+              <span>Actions</span>
+            </div>
+
+            <div class="grade-row">
+              <span>John Doe</span>
+              <span>SS2A</span>
+              <span
+                ><input
+                  type="number"
+                  class="grade-input"
+                  value="18"
+                  min="0"
+                  max="20"
+              /></span>
+              <span
+                ><input
+                  type="number"
+                  class="grade-input"
+                  value="19"
+                  min="0"
+                  max="20"
+              /></span>
+              <span
+                ><input
+                  type="number"
+                  class="grade-input"
+                  value="15"
+                  min="0"
+                  max="15"
+              /></span>
+              <span
+                ><input
+                  type="number"
+                  class="grade-input"
+                  value="38"
+                  min="0"
+                  max="40"
+              /></span>
+              <span class="total-grade">90/95</span>
+              <span class="final-grade">A1</span>
+              <span
+                ><button class="btn-small" onclick="saveGrade(this)">
+                  Save
+                </button></span
+              >
+            </div>
+
+            <div class="grade-row">
+              <span>Sarah Johnson</span>
+              <span>SS2A</span>
+              <span
+                ><input
+                  type="number"
+                  class="grade-input"
+                  value="17"
+                  min="0"
+                  max="20"
+              /></span>
+              <span
+                ><input
+                  type="number"
+                  class="grade-input"
+                  value="18"
+                  min="0"
+                  max="20"
+              /></span>
+              <span
+                ><input
+                  type="number"
+                  class="grade-input"
+                  value="14"
+                  min="0"
+                  max="15"
+              /></span>
+              <span
+                ><input
+                  type="number"
+                  class="grade-input"
+                  value="35"
+                  min="0"
+                  max="40"
+              /></span>
+              <span class="total-grade">84/95</span>
+              <span class="final-grade">B2</span>
+              <span
+                ><button class="btn-small" onclick="saveGrade(this)">
+                  Save
+                </button></span
+              >
+            </div>
+          </div>
+        </div>
+
+        <div id="previous-grading" class="grading-content">
+          <h3>Previous Term Results</h3>
+          <p>
+            First Term marking has been completed and submitted to the
+            Principal.
+          </p>
+          <div class="term-summary">
+            <div class="summary-item">
+              <span class="summary-label">Average Class Performance</span>
+              <span class="summary-value">87.5%</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">Highest Score</span>
+              <span class="summary-value">95% (A1)</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">Lowest Score</span>
+              <span class="summary-value">72% (B3)</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="reports-grading" class="grading-content">
+          <h3>Mark Reports</h3>
+          <div class="reports-grid">
+            <div class="report-item">
+              <h4>Class Performance Report</h4>
+              <p>Comprehensive analysis of class performance trends</p>
+              <button
+                class="btn-secondary"
+                onclick="generateReport('class-performance')"
+              >
+                Generate
+              </button>
+            </div>
+            <div class="report-item">
+              <h4>Individual Student Report</h4>
+              <p>Detailed progress report for individual students</p>
+              <button
+                class="btn-secondary"
+                onclick="generateReport('student-individual')"
+              >
+                Generate
+              </button>
+            </div>
+            <div class="report-item">
+              <h4>Subject Analysis</h4>
+              <p>Mathematics subject performance analysis</p>
+              <button
+                class="btn-secondary"
+                onclick="generateReport('subject-analysis')"
+              >
+                Generate
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="attendance" class="attendance-section">
+        <h2>Attendance Management</h2>
+        <div class="attendance-controls">
+          <select id="class-select" onchange="loadClassAttendance()">
+            <option value="">Select Class</option>
+            <option value="ss1a">SS1A</option>
+            <option value="ss2a">SS2A</option>
+            <option value="ss3a">SS3A</option>
+          </select>
+          <input
+            type="date"
+            id="attendance-date"
+            onchange="loadClassAttendance()"
+          />
+          <button class="btn-primary" onclick="saveAttendance()">
+            Save Attendance
+          </button>
+        </div>
+
+        <div class="attendance-table">
+          <div class="attendance-header">
+            <span>Student Name</span>
+            <span>Status</span>
+            <span>Remarks</span>
+          </div>
+
+          <div class="attendance-row">
+            <span>John Doe</span>
+            <span>
+              <select class="attendance-status">
+                <option value="present">Present</option>
+                <option value="absent">Absent</option>
+                <option value="late">Late</option>
+                <option value="excused">Excused</option>
+              </select>
+            </span>
+            <span
+              ><input
+                type="text"
+                class="attendance-remarks"
+                placeholder="Optional remarks"
+            /></span>
+          </div>
+
+          <div class="attendance-row">
+            <span>Sarah Johnson</span>
+            <span>
+              <select class="attendance-status">
+                <option value="present" selected>Present</option>
+                <option value="absent">Absent</option>
+                <option value="late">Late</option>
+                <option value="excused">Excused</option>
+              </select>
+            </span>
+            <span
+              ><input
+                type="text"
+                class="attendance-remarks"
+                placeholder="Optional remarks"
+            /></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="assignments" class="assignments-section">
+        <h2>Assignment Management</h2>
+        <div class="assignments-header">
+          <button class="btn-primary" onclick="createAssignment()">
+            Set New Assignment
+          </button>
+        </div>
+
+        <div class="assignments-list">
+          <div class="assignment-item">
+            <div class="assignment-header">
+              <h3>Mathematics Problem Set - Chapter 8</h3>
+              <span class="due-date">Due: Dec 20, 2024</span>
+            </div>
+            <div class="assignment-details">
+              <p><strong>Class:</strong> SS2A</p>
+              <p>
+                <strong>Description:</strong> Complete problems 1-15 in Chapter
+                8. Show all work and solutions.
+              </p>
+              <p><strong>Total Marks:</strong> 15</p>
+            </div>
+            <div class="assignment-actions">
+              <button class="btn-secondary" onclick="editAssignment(this)">
+                Edit
+              </button>
+              <button class="btn-secondary" onclick="viewSubmissions(this)">
+                View Submissions
+              </button>
+              <button class="btn-danger" onclick="deleteAssignment(this)">
+                Delete
+              </button>
+            </div>
+          </div>
+
+          <div class="assignment-item">
+            <div class="assignment-header">
+              <h3>Algebra Quiz - Linear Equations</h3>
+              <span class="due-date">Due: Dec 18, 2024</span>
+            </div>
+            <div class="assignment-details">
+              <p><strong>Class:</strong> SS1A</p>
+              <p>
+                <strong>Description:</strong> Solve 20 linear equations. Time
+                limit: 45 minutes.
+              </p>
+              <p><strong>Total Marks:</strong> 20</p>
+            </div>
+            <div class="assignment-actions">
+              <button class="btn-secondary" onclick="editAssignment(this)">
+                Edit
+              </button>
+              <button class="btn-secondary" onclick="viewSubmissions(this)">
+                View Submissions
+              </button>
+              <button class="btn-danger" onclick="deleteAssignment(this)">
+                Delete
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="reports" class="reports-section">
+        <h2>Reports & Analytics</h2>
+        <div class="reports-grid">
+          <div class="report-card">
+            <div class="report-icon">📊</div>
+            <h3>Class Performance</h3>
+            <p>View detailed performance analytics for your classes</p>
+            <button
+              class="btn-primary"
+              onclick="viewReport('class-performance')"
+            >
+              View Report
+            </button>
+          </div>
+
+          <div class="report-card">
+            <div class="report-icon">📈</div>
+            <h3>Progress Tracking</h3>
+            <p>Track student progress over time</p>
+            <button
+              class="btn-primary"
+              onclick="viewReport('progress-tracking')"
+            >
+              View Report
+            </button>
+          </div>
+
+          <div class="report-card">
+            <div class="report-icon">📋</div>
+            <h3>Attendance Summary</h3>
+            <p>Monthly and term attendance reports</p>
+            <button
+              class="btn-primary"
+              onclick="viewReport('attendance-summary')"
+            >
+              View Report
+            </button>
+          </div>
+
+          <div class="report-card">
+            <div class="report-icon">🎯</div>
+            <h3>Mark Distribution</h3>
+            <p>Analyze mark distribution patterns</p>
+            <button
+              class="btn-primary"
+              onclick="viewReport('grade-distribution')"
+            >
+              View Report
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="teachers-portal.js"></script>
+  </body>
+</html>
